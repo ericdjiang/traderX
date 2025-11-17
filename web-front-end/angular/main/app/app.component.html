@@ -1,2 +1,2 @@
-<app-header (switchTheme)="themeService.switchTheme()"></app-header>
+<app-header (switchTheme)="themeService.switchTheme()" *ngIf="showHeader"></app-header>
 <router-outlet></router-outlet>
